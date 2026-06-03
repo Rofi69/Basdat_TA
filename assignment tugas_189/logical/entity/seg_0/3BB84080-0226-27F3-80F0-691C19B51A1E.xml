@@ -1,0 +1,79 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="3BB84080-0226-27F3-80F0-691C19B51A1E" name="Medicine_Category">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-03-01 15:42:50 UTC</createdTime>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<engineerTo>
+<item key="EF56AED6-D88C-4F51-5E83-FA278AA029E4" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Category_id" id="2047314E-D06A-3302-F52B-51DAFE10E550">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-03-01 15:43:03 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Kategori adalah identitas unik yang bersifat permanen dan tidak akan berubah setelah dibuat.]]></comment>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<engineerTo>
+<item key="EF56AED6-D88C-4F51-5E83-FA278AA029E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Category_name" id="F1645F74-75F8-B46B-FDC2-3D8661A15BA2">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-03-01 15:47:27 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: Nama kategori obat (misal: Obat Keras, Obat Bebas) bersifat tetap dan standar.]]></comment>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<engineerTo>
+<item key="EF56AED6-D88C-4F51-5E83-FA278AA029E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Description" id="265EFCA0-6F2C-BC01-0C03-F11D48E9A7E7">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-03-01 15:48:13 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: Deskripsi kategori bersifat informatif dan sangat jarang berubah.]]></comment>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<engineerTo>
+<item key="EF56AED6-D88C-4F51-5E83-FA278AA029E4" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="C470D449-E44B-02B4-758F-0C50356A197E" name="Medicine_Category PK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-03-01 15:43:21 UTC</createdTime>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="EF56AED6-D88C-4F51-5E83-FA278AA029E4" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>2047314E-D06A-3302-F52B-51DAFE10E550</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

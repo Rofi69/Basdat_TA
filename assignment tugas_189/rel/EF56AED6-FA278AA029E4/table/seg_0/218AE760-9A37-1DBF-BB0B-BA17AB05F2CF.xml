@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="218AE760-9A37-1DBF-BB0B-BA17AB05F2CF" name="Pharmacist">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>91412B4B-7E51-17B4-A530-699223E3B1D5</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Staff_id" id="1659BB54-7E23-F309-9BC4-441513EDC1FA">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Pegawai unik untuk setiap apoteker dan tidak berubah selama ia bekerja.]]></comment>
+<generatorID>7ED14AF1-1C5D-FFB0-C135-158D52346563</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Staff_name" id="465F2BBC-98D3-5322-D233-B97FEC1EFCB1">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: Nama pegawai bersifat tetap.]]></comment>
+<generatorID>4094365B-6BFA-97BC-C87F-B4EC62285060</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Phone_number" id="DA2F95A9-079A-8E1D-AAF2-87FDF59EEF77">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Volatile (V).
+Alasan: Nomor telepon pegawai bisa berganti sewaktu-waktu.]]></comment>
+<generatorID>58B6BDB9-43E7-E0C7-59C0-B489FBA17E5E</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Work_shift" id="16B2B99B-1CF9-5C93-C67B-8050E6E5FCAA">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Volatile (V).
+Alasan: Jadwal shift apoteker (misal: Pagi/Malam) dinamis dan bisa berubah setiap minggu.]]></comment>
+<generatorID>0A67F192-6F26-3518-2229-EA3F160227EA</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 BYTE</dataTypeSize>
+<ownDataTypeParameters>50 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Pharmacist_Staff_id" id="94184B53-8064-119D-210D-1968517CE8E3">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Pegawai unik untuk setiap apoteker dan tidak berubah selama ia bekerja.]]></comment>
+<generatorID>05D4DB65-0E5A-D6FF-C04C-913815FEF09F</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="45F91DE9-00DC-6FAE-D8FC-BECC141D8339" referredColumn="1659BB54-7E23-F309-9BC4-441513EDC1FA"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="201AF11A-2560-32C0-39E9-F98D12BC4E23" name="Pharmacist_PK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>E83B2E6D-E95C-5A1D-5D47-88B9CAF1C681</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1659BB54-7E23-F309-9BC4-441513EDC1FA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="74FFE065-DA41-E852-0538-5BE8B1CBDB84" name="Pharmacist_Pharmacist_FK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>C06AE41F-8CB2-26B2-2F0E-98EA6D1EDBC8</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="94184B53-8064-119D-210D-1968517CE8E3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

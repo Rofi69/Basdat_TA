@@ -1,0 +1,76 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8373ED08-8EE9-E972-24CD-E712C5B351FE" name="Liquid">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>79285BCA-E5A2-9F6A-80AE-C0E3CA30BF22</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Medicine_id" id="929D0FE2-C01B-152F-05C7-D19BDABA462E">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Obat adalah kunci unik yang tidak boleh diganti setelah didaftarkan.]]></comment>
+<generatorID>0ACF6621-21F3-93D8-8514-6A3D565154CA</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7F6B992D-23EC-0054-0447-1F0677276AE2" referredColumn="22D7B001-16F2-5925-A52E-88C704FCE77A"/>
+</associations>
+</Column>
+<Column name="Vol_Mg" id="F266ED96-D4D7-299E-F3E9-577D0FE7EA3D">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>D95B82E6-E6DB-8FE8-17C4-A2467D675A09</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Has_alcohol" id="68ABF937-1D18-9E29-BEE4-13B424E2EB24">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>77DA4C57-C98C-73D1-21DA-A66A9E9B5FF6</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2D9FFEE5-A216-86EB-8151-A2F6088059EC" name="Liquid_PK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>26BA6275-94B4-6DCC-B79C-6128E32B1813</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="929D0FE2-C01B-152F-05C7-D19BDABA462E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="48713DEF-2822-1AD3-9BB3-EFF737A7A59E" name="Liquid_Medicine_FK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>1898D968-7CC1-DA6A-A4FA-7C9E1B65ECEF</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="929D0FE2-C01B-152F-05C7-D19BDABA462E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

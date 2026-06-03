@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9AC67B7A-300D-F220-6C7F-7FBB657A0FE6" name="tablet">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>98273350-EE6A-25A6-C2C0-7C7428FD82B8</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Medicine_id" id="B98706EB-7FE2-1654-6233-E079470E82AB">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Obat adalah kunci unik yang tidak boleh diganti setelah didaftarkan.]]></comment>
+<generatorID>0ACF6621-21F3-93D8-8514-6A3D565154CA</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DFE0722C-0F08-E372-6F0E-238105D7CF8A" referredColumn="22D7B001-16F2-5925-A52E-88C704FCE77A"/>
+</associations>
+</Column>
+<Column name="PIll_count" id="742B5ED7-ED3A-3373-E676-20DF566685FF">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>D2FC07D5-2F79-DD1C-5227-CD30AC18B0CA</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dose_Mg" id="A2BA86DF-9809-8B7A-A6ED-278DDFB41E59">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>A5F1E9DE-EF23-6E7B-AEB1-EF166290EA61</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="281EAB80-42A7-B967-5608-2C8AC3B5155E" name="tablet_PK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>26BA6275-94B4-6DCC-B79C-6128E32B1813</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B98706EB-7FE2-1654-6233-E079470E82AB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B66F0116-588E-DEC5-6B35-1FAA96B9B4FC" name="tablet_Medicine_FK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>CE92EEFF-42AC-7718-E41A-2DB4CF1800F8</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B98706EB-7FE2-1654-6233-E079470E82AB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

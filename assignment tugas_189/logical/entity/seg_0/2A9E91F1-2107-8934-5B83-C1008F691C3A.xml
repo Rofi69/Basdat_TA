@@ -1,0 +1,95 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="2A9E91F1-2107-8934-5B83-C1008F691C3A" name="Doctor">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-03-01 16:56:35 UTC</createdTime>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<engineerTo>
+<item key="EF56AED6-D88C-4F51-5E83-FA278AA029E4" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Doctor_id" id="7654A1AD-9BED-8006-69C9-7AE122E1AFEC">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-03-01 16:56:43 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Dokter adalah kunci unik pendaftaran di sistem dan bersifat permanen.]]></comment>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<engineerTo>
+<item key="EF56AED6-D88C-4F51-5E83-FA278AA029E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Doctor_name" id="4DDE9429-A159-C0C4-9DBF-33C7FDA5BE9B">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-03-01 16:56:52 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: Nama dokter bersifat tetap.]]></comment>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<engineerTo>
+<item key="EF56AED6-D88C-4F51-5E83-FA278AA029E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Specialization" id="6893F488-FD0C-3967-BDC4-B0D66B084FFB">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-03-01 16:57:08 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: Spesialisasi dokter (misal: Spesialis Anak) sangat jarang berubah.]]></comment>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<engineerTo>
+<item key="EF56AED6-D88C-4F51-5E83-FA278AA029E4" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Phone_num" id="1BED4750-A476-7870-16C8-90713F830186">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-03-01 16:58:23 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Volatile (V).
+Alasan: Nomor telepon dokter bisa berganti sewaktu-waktu.]]></comment>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<engineerTo>
+<item key="EF56AED6-D88C-4F51-5E83-FA278AA029E4" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 BYTE</dataTypeSize>
+<ownDataTypeParameters>20 BYTE,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="18829705-D59E-CA62-D6D6-8FF8C90286C5" name="Doctor PK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-03-01 16:56:50 UTC</createdTime>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="EF56AED6-D88C-4F51-5E83-FA278AA029E4" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>7654A1AD-9BED-8006-69C9-7AE122E1AFEC</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

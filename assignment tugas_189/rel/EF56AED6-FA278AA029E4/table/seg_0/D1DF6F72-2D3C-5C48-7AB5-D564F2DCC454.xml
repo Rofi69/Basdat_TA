@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D1DF6F72-2D3C-5C48-7AB5-D564F2DCC454" name="Relation_11">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Medicine_Medicine_id" id="6F4FC19F-7EE7-D02B-5EBA-6A58F53B0B59">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F723DD78-B7CD-6FE8-D3E1-B226A36534A3" referredColumn="22D7B001-16F2-5925-A52E-88C704FCE77A"/>
+</associations>
+</Column>
+<Column name="SalesTrans_id" id="1EA68818-53CB-0986-8FA3-C053877696C7">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B86BB615-0BBB-5947-157B-8F0ACE9B969F" referredColumn="685FB103-9F91-D2CF-C553-B39BBAA717BD"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BBD84890-9F1D-DEAD-6D7B-B9859C7D9E79" name="Relation_11_PK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6F4FC19F-7EE7-D02B-5EBA-6A58F53B0B59"/>
+<colUsage columnID="1EA68818-53CB-0986-8FA3-C053877696C7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="07A95038-6FA6-1020-D4C5-EF90DF47C781" name="Relation_11_Medicine_FK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>23F01EB5-8CB3-E898-0311-61BD5C77B0A3</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6F4FC19F-7EE7-D02B-5EBA-6A58F53B0B59"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="140D7FF8-AC33-DF85-B844-1835EECFD91E" name="Rel11_SalesTrans_FK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>23F01EB5-8CB3-E898-0311-61BD5C77B0A3</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1EA68818-53CB-0986-8FA3-C053877696C7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

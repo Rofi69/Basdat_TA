@@ -1,0 +1,89 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="00D75EE6-262E-DEB5-35C5-DE4F1A0B6DDD" name="Cash_payment">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>ADB13D0B-3766-FA24-AFA0-028F971B89F7</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Cash_id" id="8520EF90-2907-E75D-9B41-F979B32BA8C2">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>37B14A21-7943-EE8E-2321-6C616052B3AD</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Amount_paid" id="F0602F39-0529-BB39-23C6-6D223F90847A">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>B81432E3-2903-81AB-A815-335CB93A8D40</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,15,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Sales_transaction_Transaction_id" id="75F4F82C-8724-273B-CA2D-D3FFDE0FD133">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Transaksi unik untuk setiap struk dan tidak mungkin diubah.]]></comment>
+<generatorID>709D496C-0B38-1DF1-D480-FD3C9F51CCD7</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B6AC5E28-DF58-DB29-3594-4AC49B04EF15" referredColumn="685FB103-9F91-D2CF-C553-B39BBAA717BD"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="93945936-09ED-43FC-4ADD-C3DD3B3D9893" name="Cash_payment_PK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>EFFC0540-7691-9B88-1392-7CAC22F4D64A</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8520EF90-2907-E75D-9B41-F979B32BA8C2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9454E972-D2AD-0164-E22D-F8804929D97A" name="Cash_payment__IDX">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>3E697142-09ED-9A71-9F97-6ECCB90BCA7F</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="75F4F82C-8724-273B-CA2D-D3FFDE0FD133"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3BB6AEBF-CA47-0AD1-A46F-0D9381AB871D" name="Cash_payment_Sales_transaction_FK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:58:41 UTC</createdTime>
+<generatorID>3E697142-09ED-9A71-9F97-6ECCB90BCA7F</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="75F4F82C-8724-273B-CA2D-D3FFDE0FD133"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

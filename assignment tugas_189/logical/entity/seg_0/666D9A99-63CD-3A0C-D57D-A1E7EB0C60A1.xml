@@ -1,0 +1,74 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="666D9A99-63CD-3A0C-D57D-A1E7EB0C60A1" name="Prescription_item">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:35:51 UTC</createdTime>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<engineerTo>
+<item key="EF56AED6-D88C-4F51-5E83-FA278AA029E4" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Item_id" id="E0F2020B-6F1A-60E7-42D5-2203A6DBD9B4">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:36:07 UTC</createdTime>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<engineerTo>
+<item key="EF56AED6-D88C-4F51-5E83-FA278AA029E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Qty" id="A2165C49-7CBD-1F14-D881-162B22218E13">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:36:18 UTC</createdTime>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<engineerTo>
+<item key="EF56AED6-D88C-4F51-5E83-FA278AA029E4" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Presciption_id" id="06583039-CDA1-00D0-B4B8-8D2651690E99">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:36:52 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Resep unik dan permanen untuk satu lembar resep.]]></comment>
+<generatorID>3B4840DD-15E6-E9A9-2A4A-537CFAFF34EB</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<engineerTo>
+<item key="EF56AED6-D88C-4F51-5E83-FA278AA029E4" value="true"/>
+</engineerTo>
+<referedAttribute>F8F498FA-71EA-5328-1442-16609468FEC7</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="8E9E9D5A-2CEF-9320-A16C-035524A4D90B" name="Prescription_item PK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-04-20 08:36:17 UTC</createdTime>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<engineerTo>
+<item key="EF56AED6-D88C-4F51-5E83-FA278AA029E4" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>E0F2020B-6F1A-60E7-42D5-2203A6DBD9B4</attributeRef>
+<attributeRef>06583039-CDA1-00D0-B4B8-8D2651690E99</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

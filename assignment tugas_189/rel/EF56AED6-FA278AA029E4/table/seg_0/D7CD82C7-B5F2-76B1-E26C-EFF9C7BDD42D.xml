@@ -1,0 +1,120 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D7CD82C7-B5F2-76B1-E26C-EFF9C7BDD42D" name="Transaction_Detail">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-05-21 18:16:48 UTC</createdTime>
+<generatorID>92FB1E0E-E517-5C66-8400-B68539F727F2</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Quantity" id="14BAFCBD-3CDC-2D4F-2F26-1D3DB7716762">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-05-21 18:16:48 UTC</createdTime>
+<generatorID>AAAA7F39-D155-9A21-842C-25F32FE98FE3</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Price_Per_Unit" id="6036710C-3345-97D2-32A6-F95FF0A6CD62">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-05-21 18:16:48 UTC</createdTime>
+<generatorID>3415A957-D641-CFFA-1FF2-2BA9B22E10ED</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SubTotal" id="59B1ED78-28DA-0296-BCC7-28283E689A9E">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-05-21 18:16:48 UTC</createdTime>
+<generatorID>07267593-C84B-F914-24C6-B4E4F09365A5</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Sales_transaction_Transaction_id" id="F13A29BB-FB57-EAC8-ED58-F7F5E51457E0">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-05-21 18:16:48 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Transaksi unik untuk setiap struk dan tidak mungkin diubah.]]></comment>
+<generatorID>A276F8F6-84B7-1AA5-6D1D-A9C5717569BA</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C0924FFA-CB9A-8CC7-255F-6617FA624F6A" referredColumn="685FB103-9F91-D2CF-C553-B39BBAA717BD"/>
+</associations>
+</Column>
+<Column name="Medicine_Medicine_id" id="0847B935-C551-644C-9A56-99179816D789">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-05-21 18:16:48 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Obat adalah kunci unik yang tidak boleh diganti setelah didaftarkan.]]></comment>
+<generatorID>3C981CFA-4435-C0EF-A289-E8A1E574EBED</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="21EA31B7-DD72-1B4F-16F5-47D71597FAD5" referredColumn="22D7B001-16F2-5925-A52E-88C704FCE77A"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="CEBAE085-AC9C-1F13-E784-68B49018488F" name="Transaction_Detail_PK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-05-21 18:16:48 UTC</createdTime>
+<generatorID>2797C156-2E7C-884D-2C7E-9292153E2F5E</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F13A29BB-FB57-EAC8-ED58-F7F5E51457E0"/>
+<colUsage columnID="0847B935-C551-644C-9A56-99179816D789"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C21C7E6C-53F7-F507-0170-EEA73D6C76F8" name="Transaction_Detail_Sales_transaction_FK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-05-21 18:16:48 UTC</createdTime>
+<generatorID>6235211D-86B3-A821-0E2B-C9242BD1C8C1</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F13A29BB-FB57-EAC8-ED58-F7F5E51457E0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BC87A6E6-8671-53BD-8575-C0BBDE4A9885" name="Transaction_Detail_Medicine_FK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-05-21 18:16:48 UTC</createdTime>
+<generatorID>24B58731-4620-2F4E-BE12-0FAA67DF7B0A</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0847B935-C551-644C-9A56-99179816D789"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
